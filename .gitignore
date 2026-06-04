@@ -1,0 +1,32 @@
+# Environment — contains API keys — NEVER commit this
+.env
+
+# Virtual environment — too large, recreated from requirements.txt
+.venv/
+
+# Python cache files — auto-generated
+__pycache__/
+*.pyc
+*.pyo
+
+# Data files — users upload their own
+data/*
+!data/.gitkeep
+
+# Output files — generated at runtime
+outputs/
+
+# VS Code settings
+.vscode/
+
+# Lock file — uv specific, not needed for pip users
+uv.lock
+
+# Generated parquet script — optional
+generate_parquet.py
+
+# Test folder
+test/
+
+# pyproject.toml — uv specific
+pyproject.toml
